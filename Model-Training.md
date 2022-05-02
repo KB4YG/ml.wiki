@@ -13,5 +13,9 @@ There are two main machine learning libraries [TensorFlow](https://github.com/te
 
 ## TensorFlow
 
+In `training\tensorflow` [here](https://github.com/KB4YG/ml/tree/main/training/Tensorflow) you'll a pair of Jupiter notebooks for training a TensorFlow Lite model. These can be used on your own computer by installing Jupiter Notebook or using [Google Colab](https://colab.research.google.com/?utm_source=scs-index) to train in the cloud. `google-exp.ipynb` is a training example provided by Google while `roboflow-exp.ipynb` is an example provide by roboflow for importing datasets from their website. Each guide should provide you with enough information to train your own model.
 
 ## PyTorch
+
+YOLOv5 provides a training guide for creating TFLite models base on the yolo dataset. You can find the guide in `training\pytorch` [here](https://github.com/KB4YG/ml/blob/main/training/pytorch/Custom_Yolo_V5.ipynb).
+
