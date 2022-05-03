@@ -52,10 +52,10 @@ MODEL_NAME/
 |--- info.txt # Optional - model details such as source, etc.
 ```
 
-Your model should include the following output_details:
-[0] - Bounding box coordinates of detected objects
-[1] - Class index of detected objects
-[2] - Confidence of detected objects
+Your model should include the following output_details: <br>
+[0] - Bounding box coordinates of detected objects <br>
+[1] - Class index of detected objects <br>
+[2] - Confidence of detected objects <br>
 
 # Design Details
 
